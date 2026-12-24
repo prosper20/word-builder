@@ -27,23 +27,12 @@ learn from.
    - why you think it's an improvement,
    - anything you deliberately left alone.
 
-## Ideas for first contributions
+## Finding something to work on
 
-You're welcome to invent your own, but here are some starting points:
-
-- **Split up `App.jsx`.** It currently does everything. Try extracting the word
-  display, the letter buttons, and the results screen into their own components.
-- **Extract the game logic.** Building a round, choosing hidden letters, and
-  checking answers could live in plain helper functions or a custom hook.
-- **Trim unnecessary state.** Some values are stored in state even though they
-  can be derived from other values.
-- **Make naming consistent.** The code mixes styles like `camelCase` and
-  `snake_case`.
-- **Reduce duplication.** For example, the array-shuffle and class-name building
-  appear in more than one place.
-- **Improve accessibility.** Add keyboard support, ARIA labels, and feedback
-  that doesn't rely on color alone.
-- **Add tests.** There are currently none — even a few would help.
+Read through the code and pick whatever stands out to you — anything you'd flag
+in a real code review is fair game. Correctness, readability, structure,
+accessibility, testing: it's all open. Finding the rough edges yourself is part
+of the practice, so we don't hand out a checklist.
 
 ## Guidelines
 

@@ -1,0 +1,13 @@
+TODO
+
+[x] show word with blanks
+[x] letter buttons
+[x] results screen
+[x] play again button
+[ ] difficulty levels
+[ ] sound effects
+[ ] save high score
+[ ] keyboard support
+[ ] write some tests
+[ ] remove old files (App.old.jsx, old-styles.css?)
+[ ] pick a hosting provider

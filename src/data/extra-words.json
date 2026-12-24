@@ -1,0 +1,5 @@
+{
+  "easy": ["ant", "bat", "cap", "dot", "fan", "gum", "hen", "jam", "key", "log"],
+  "medium": ["plant", "chair", "mouse", "snake", "cloud", "bread", "spoon"],
+  "hard": ["castle", "dragon", "guitar", "pirate", "rocket", "window"]
+}

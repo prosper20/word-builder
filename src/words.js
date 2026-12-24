@@ -1,5 +1,3 @@
-// A small built-in list of simple words for young children (2-6 letters).
-// No backend / database - the whole word list just lives here.
 export const WORDS = [
   'cat',
   'dog',

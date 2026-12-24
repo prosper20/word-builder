@@ -13,10 +13,9 @@ Built with **React + Vite** — no backend, no database, just a frontend.
 **This project is intentionally imperfect.**
 
 It was created as a shared practice ground for **code review and refactoring**.
-The game works, but the code has deliberate maintainability problems baked in —
-a giant do-everything component, duplicated logic, inconsistent naming, some
-unnecessary state, little separation of concerns, thin error handling, a few
-accessibility gaps, and no tests.
+The game works, but the code has deliberate rough edges baked in — the kind of
+maintainability problems you'd find and clean up in a real review. Part of the
+exercise is spotting them yourself.
 
 **You are invited to make it better.** 🎉
 
@@ -91,20 +90,11 @@ word-builder/
 
 ---
 
-## 🛠️ Example refactoring opportunities
+## 🛠️ How to practice
 
-Just a few ideas (you don't have to do these, and you're encouraged to find your
-own):
-
-- Break `App.jsx` into smaller components (word display, letter buttons,
-  results screen, etc.).
-- Pull the game logic (building a round, checking answers) out into helper
-  functions or a custom hook.
-- Remove state that doesn't need to exist and derive it instead.
-- Make naming consistent.
-- Improve accessibility (keyboard support, ARIA labels, not relying on color
-  alone for feedback).
-- Add automated tests — there currently aren't any.
+Read through the code, trust your own judgment about what could be clearer,
+safer, or better organized, and improve it. There's no single "right" answer —
+seeing how different people clean up the same starting point is the whole point.
 
 Have fun, and happy refactoring! 💛
 
