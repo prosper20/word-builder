@@ -9,9 +9,10 @@ backend and no database — everything runs in the browser.
 
 ## Data flow
 
-The word list lives in `src/words.js` as a flat array. When a round starts, the
-app picks a random word, chooses which letters to hide, and builds the set of
-letter buttons (the hidden letters plus some random distractors).
+The word list lives in `src/words.js` as a flat array. When a round starts,
+`src/game.js` picks a random word, chooses which letters to hide, and builds the
+set of letter buttons (the hidden letters plus some random distractors). The
+component just renders that round and tracks the player's progress.
 
 Originally the plan was to split the words into difficulty levels (see
 `src/data/extra-words.json`) and let the player choose easy / medium / hard, but
@@ -20,10 +21,10 @@ that was never wired up. The app still only uses the flat list in `words.js`.
 ## Components
 
 - `main.jsx` — mounts the React tree.
-- `App.jsx` — the whole game.
-
-An earlier version of the main screen used a single text input instead of
-clickable letters; that version is kept in `src/App.old.jsx` for reference.
+- `App.jsx` — the play screen and game state.
+- `components/ResultsCard.jsx` — the end-of-game results screen.
+- `game.js` — pure round-generation logic (no React).
+- `utils.js` — small generic array/number helpers used by `game.js`.
 
 ## State
 
@@ -34,8 +35,7 @@ attempts are left, and the running tallies for correct / incorrect / score.
 ## Styling
 
 Global styles and the page background are in `src/index.css`. The game's own
-styles are in `src/App.css`. There is also an `old-styles.css` from the first
-pass that is no longer loaded.
+styles are in `src/App.css`.
 
 ## Ideas / future work
 

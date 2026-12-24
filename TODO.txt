@@ -9,5 +9,5 @@ TODO
 [ ] save high score
 [ ] keyboard support
 [ ] write some tests
-[ ] remove old files (App.old.jsx, old-styles.css?)
+[x] remove old files (App.old.jsx, old-styles.css?)
 [ ] pick a hosting provider
